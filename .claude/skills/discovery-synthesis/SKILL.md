@@ -36,7 +36,7 @@ The failure modes I see most: synthesis that confirms what you already believed,
 
 Portable summaries only: [references/](references/). In PM Brain, load the canonical files.
 
-**Check the initiative first.** `3-Work/[initiative]/research/README.md` may declare study-specific deltas (e.g. Produktland: an org study that stops at synthesis and leaves out the needs/opportunities sections). Follow the deltas; they adapt the canonical method, they don't replace it. Check `4-Research/`, existing snapshots and `1-Context/` before asking the user for written facts.
+**Check the initiative first.** `3-Work/[initiative]/research/README.md` may declare study-specific deltas (e.g. a comparative org study that stops at synthesis and leaves out the needs/opportunities sections). Follow the deltas; they adapt the canonical method, they don't replace it. Check `4-Research/`, existing snapshots and `1-Context/` before asking the user for written facts.
 
 ## Flow A — Transcript → snapshot
 
