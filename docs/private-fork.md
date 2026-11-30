@@ -10,7 +10,7 @@ This repo is a **private fork**: framework + skills stay mergeable with [upstrea
 | `USER.md` (your filled profile) | **Yes** (tracked on this fork) | **Never** |
 | `USER.template.md` (placeholders) | Yes | Yes — ships on public `pm-brain` |
 | `1-Context/` (company, avatars) | Yes | Never |
-| `3-Work/` (Produktland, job search, initiatives) | Yes | Never |
+| `3-Work/` (initiatives, hypotheses, signals) | Yes | Never |
 | `4-Research/` artifacts | Yes | Never |
 | `5-Growth/` scaffolds (`decisions.md`, `showcase.md`, `weekly/template.md`, READMEs) | Yes | Yes |
 | Filled `5-Growth/decisions.md`, `showcase.md`, `weekly/YYYY-Www.md` | Yes | Never |
